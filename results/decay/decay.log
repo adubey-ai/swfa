@@ -1,0 +1,24 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7812.73it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 235499.66 examples/s]
+Generating train split:   0%|          | 0/1801350 [00:00<?, ? examples/s]Generating train split:   2%|▏         | 38000/1801350 [00:00<00:04, 378325.35 examples/s]Generating train split:   6%|▌         | 103000/1801350 [00:00<00:03, 527634.75 examples/s]Generating train split:   9%|▉         | 164000/1801350 [00:00<00:02, 561550.21 examples/s]Generating train split:  12%|█▏        | 225000/1801350 [00:00<00:02, 527611.12 examples/s]Generating train split:  16%|█▌        | 286000/1801350 [00:00<00:02, 553238.31 examples/s]Generating train split:  19%|█▉        | 349000/1801350 [00:00<00:02, 575059.59 examples/s]Generating train split:  24%|██▎       | 426000/1801350 [00:00<00:02, 545216.77 examples/s]Generating train split:  27%|██▋       | 485000/1801350 [00:00<00:02, 553281.44 examples/s]Generating train split:  30%|███       | 546000/1801350 [00:00<00:02, 566202.65 examples/s]Generating train split:  35%|███▌      | 634000/1801350 [00:01<00:02, 570278.37 examples/s]Generating train split:  39%|███▉      | 700000/1801350 [00:01<00:01, 589581.60 examples/s]Generating train split:  42%|████▏     | 764000/1801350 [00:01<00:01, 601915.55 examples/s]Generating train split:  46%|████▌     | 825000/1801350 [00:01<00:01, 599169.38 examples/s]Generating train split:  49%|████▉     | 887000/1801350 [00:01<00:01, 602826.89 examples/s]Generating train split:  53%|█████▎    | 957675/1801350 [00:01<00:01, 629726.31 examples/s]Generating train split:  57%|█████▋    | 1031675/1801350 [00:01<00:01, 658925.23 examples/s]Generating train split:  63%|██████▎   | 1130675/1801350 [00:01<00:01, 649448.87 examples/s]Generating train split:  68%|██████▊   | 1222675/1801350 [00:02<00:00, 704170.14 examples/s]Generating train split:  72%|███████▏  | 1305675/1801350 [00:02<00:00, 734061.72 examples/s]Generating train split:  77%|███████▋  | 1381675/1801350 [00:02<00:00, 738245.27 examples/s]Generating train split:  81%|████████  | 1458675/1801350 [00:02<00:00, 747063.31 examples/s]Generating train split:  86%|████████▌ | 1545675/1801350 [00:02<00:00, 678678.25 examples/s]Generating train split:  91%|█████████ | 1635675/1801350 [00:02<00:00, 649411.02 examples/s]Generating train split:  96%|█████████▌| 1723675/1801350 [00:02<00:00, 625802.31 examples/s]Generating train split: 100%|██████████| 1801350/1801350 [00:02<00:00, 622128.99 examples/s]Generating train split: 100%|██████████| 1801350/1801350 [00:02<00:00, 619617.40 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 382428.42 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+# Qwen/Qwen2.5-1.5B, 8 x 2048 tokens of wikitext-103 test, 28 layers, heads averaged
+exponential fit over delta in [1, 2047]: lambda = 0.001106, A0 = 0.0004732, R^2 (log space) = 0.647
+mean attention on the sink token (key 0): 0.338
+  delta=    1  mean weight 6.381e-02
+  delta=    2  mean weight 3.670e-02
+  delta=    4  mean weight 1.945e-02
+  delta=    8  mean weight 9.945e-03
+  delta=   16  mean weight 4.753e-03
+  delta=   32  mean weight 2.647e-03
+  delta=   64  mean weight 1.207e-03
+  delta=  128  mean weight 5.826e-04
+  delta=  256  mean weight 3.688e-04
+  delta=  512  mean weight 1.928e-04
+  delta= 1024  mean weight 1.218e-04
+  delta= 2047  mean weight 0.000e+00
+wrote results_decay.csv

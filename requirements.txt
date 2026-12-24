@@ -1,0 +1,7 @@
+torch>=2.5
+triton
+# benchmarks only:
+flash-attn
+# decay_fit.py only:
+transformers
+datasets

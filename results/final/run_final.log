@@ -1,0 +1,596 @@
+Using CPython 3.12.16 interpreter at: /venv/main/bin/python3.12
+Creating virtual environment at: fa
+Activate with: source fa/bin/activate
+Using Python 3.12.16 environment at: fa
+Resolved 25 packages in 600ms
+Downloading nvidia-cusolver-cu12 (255.1MiB)
+Downloading sympy (6.0MiB)
+Downloading setuptools (1.2MiB)
+Downloading triton (148.4MiB)
+Downloading networkx (2.0MiB)
+Downloading torch (847.9MiB)
+Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+ Downloaded setuptools
+Downloading nvidia-cufile-cu12 (1.1MiB)
+Downloading nvidia-cublas-cu12 (566.8MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
+Downloading nvidia-cusparse-cu12 (274.9MiB)
+Downloading nvidia-cusparselt-cu12 (273.9MiB)
+Downloading nvidia-curand-cu12 (60.7MiB)
+Downloading nvidia-cufft-cu12 (184.2MiB)
+Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
+Downloading nvidia-nccl-cu12 (307.4MiB)
+Downloading nvidia-cudnn-cu12 (674.0MiB)
+ Downloaded nvidia-cufile-cu12
+ Downloaded networkx
+ Downloaded sympy
+ Downloaded nvidia-cuda-cupti-cu12
+ Downloaded nvidia-nvjitlink-cu12
+ Downloaded triton
+ Downloaded nvidia-curand-cu12
+ Downloaded nvidia-cuda-nvrtc-cu12
+ Downloaded nvidia-cusolver-cu12
+ Downloaded nvidia-cusparse-cu12
+ Downloaded nvidia-cufft-cu12
+ Downloaded nvidia-cusparselt-cu12
+ Downloaded nvidia-nccl-cu12
+ Downloaded nvidia-cublas-cu12
+ Downloaded torch
+ Downloaded nvidia-cudnn-cu12
+Prepared 25 packages in 18.17s
+Installed 25 packages in 1.22s
+ + filelock==4.6.1
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.3
+ + mpmath==1.3.0
+ + networkx==3.7
+ + nvidia-cublas-cu12==12.8.4.1
+ + nvidia-cuda-cupti-cu12==12.8.90
+ + nvidia-cuda-nvrtc-cu12==12.8.93
+ + nvidia-cuda-runtime-cu12==12.8.90
+ + nvidia-cudnn-cu12==9.10.2.21
+ + nvidia-cufft-cu12==11.3.3.83
+ + nvidia-cufile-cu12==1.13.1.3
+ + nvidia-curand-cu12==10.3.9.90
+ + nvidia-cusolver-cu12==11.7.3.90
+ + nvidia-cusparse-cu12==12.5.8.93
+ + nvidia-cusparselt-cu12==0.7.1
+ + nvidia-nccl-cu12==2.27.3
+ + nvidia-nvjitlink-cu12==12.8.93
+ + nvidia-nvtx-cu12==12.8.90
+ + setuptools==78.1.0
+ + sympy==1.14.0
+ + torch==2.8.0+cu128
+ + triton==3.4.0
+ + typing-extensions==4.16.0
+Using Python 3.12.16 environment at: fa
+Resolved 2 packages in 263ms
+Downloading numpy (15.0MiB)
+ Downloaded numpy
+Prepared 2 packages in 360ms
+Installed 2 packages in 141ms
+ + numpy==2.5.5
+ + packaging==26.4
+Using Python 3.12.16 environment at: fa
+Resolved 27 packages in 7.92s
+Downloading flash-attn (244.2MiB)
+ Downloaded flash-attn
+Prepared 2 packages in 3.94s
+Installed 2 packages in 285ms
+ + einops==0.8.2
+ + flash-attn==2.8.3+cu12torch2.8cxx11abitrue (from https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3/flash_attn-2.8.3+cu12torch2.8cxx11abiTRUE-cp312-cp312-linux_x86_64.whl)
+NVIDIA A100-SXM4-40GB 2.8.0+cu128 3.4.0 2.8.3
+name, clocks.max.sm [MHz], power.limit [W], driver_version
+NVIDIA A100-SXM4-40GB, 1410 MHz, 400.00 W, 595.112.13
+== correctness: FP16, BF16, GQA (forward + backward) ==
+PASS  B=1 H= 1/ 1 N=  128 D= 64 wl=   2 wr=  2 float16  max abs err: out 1.0e-03  dq 1.6e-03  dk 1.5e-03  dv 1.3e-03
+PASS  B=1 H= 1/ 1 N=  128 D= 64 wl=   8 wr=  2 float16  max abs err: out 6.1e-04  dq 1.3e-03  dk 8.8e-04  dv 1.2e-03
+PASS  B=1 H= 1/ 1 N=  256 D= 64 wl=   6 wr=  0 float16  max abs err: out 8.5e-04  dq 1.4e-03  dk 1.4e-03  dv 1.5e-03
+PASS  B=1 H= 1/ 1 N=   45 D= 64 wl=   4 wr=  4 float16  max abs err: out 6.9e-04  dq 6.9e-04  dk 9.5e-04  dv 1.2e-03
+PASS  B=1 H= 1/ 1 N=  100 D= 64 wl= 500 wr=500 float16  max abs err: out 2.4e-04  dq 4.2e-04  dk 3.8e-04  dv 2.8e-04
+PASS  B=1 H= 1/ 1 N=  512 D= 64 wl=   0 wr=  0 float16  max abs err: out 0.0e+00  dq 2.3e-06  dk 1.8e-06  dv 0.0e+00
+PASS  B=2 H= 8/ 8 N= 1024 D= 64 wl=  64 wr= 64 float16  max abs err: out 4.8e-04  dq 1.0e-03  dk 1.1e-03  dv 6.0e-04
+PASS  B=1 H= 4/ 4 N= 2048 D=128 wl= 512 wr=512 float16  max abs err: out 1.4e-04  dq 3.5e-04  dk 2.6e-04  dv 2.3e-04
+PASS  B=1 H= 4/ 4 N= 4096 D=128 wl= 512 wr=  0 float16  max abs err: out 9.0e-04  dq 1.6e-03  dk 1.5e-03  dv 2.2e-03
+PASS  B=1 H= 2/ 2 N= 1000 D=128 wl=  37 wr= 91 float16  max abs err: out 4.5e-04  dq 6.7e-04  dk 7.6e-04  dv 5.6e-04
+PASS  B=1 H= 4/ 4 N= 2048 D=128 wl= 512 wr=512 bfloat16 max abs err: out 1.2e-03  dq 1.7e-03  dk 1.6e-03  dv 2.0e-03
+PASS  B=1 H= 4/ 4 N= 4096 D=128 wl= 512 wr=  0 bfloat16 max abs err: out 9.5e-03  dq 9.6e-03  dk 1.4e-02  dv 1.6e-02
+PASS  B=2 H= 8/ 8 N= 1000 D= 64 wl=  37 wr= 91 bfloat16 max abs err: out 3.7e-03  dq 6.2e-03  dk 6.2e-03  dv 7.7e-03
+PASS  B=1 H= 8/ 2 N= 2048 D=128 wl= 512 wr=  0 float16  max abs err: out 1.0e-03  dq 1.3e-03  dk 2.6e-03  dv 2.9e-03
+PASS  B=2 H= 8/ 1 N= 1000 D= 64 wl=  64 wr= 64 float16  max abs err: out 4.7e-04  dq 8.2e-04  dk 8.5e-04  dv 1.1e-03
+PASS  B=1 H=32/ 8 N= 4096 D=128 wl=1024 wr=  0 bfloat16 max abs err: out 8.4e-03  dq 1.1e-02  dk 1.7e-02  dv 2.5e-02
+
+16/16 passed on NVIDIA A100-SXM4-40GB
+== sym512 ==
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(512,512) fp16 fwd
+
+N=2048
+  fa2-window     0.265 ms    56.7 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.337 ms    44.7 useful TFLOPS   0.79x vs fa2-window
+  flex           0.262 ms    57.4 useful TFLOPS   1.01x vs fa2-window
+  sdpa-mask      0.669 ms    22.5 useful TFLOPS   0.40x vs fa2-window
+  swfa           0.234 ms    64.2 useful TFLOPS   1.13x vs fa2-window
+
+N=4096
+  fa2-window     0.348 ms    92.6 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.737 ms    43.7 useful TFLOPS   0.47x vs fa2-window
+  flex           0.477 ms    67.6 useful TFLOPS   0.73x vs fa2-window
+  sdpa-mask      1.847 ms    17.5 useful TFLOPS   0.19x vs fa2-window
+  swfa           0.365 ms    88.4 useful TFLOPS   0.96x vs fa2-window
+
+N=8192
+  fa2-window     0.563 ms   118.3 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      2.708 ms    24.6 useful TFLOPS   0.21x vs fa2-window
+  flex           0.676 ms    98.6 useful TFLOPS   0.83x vs fa2-window
+  sdpa-mask      7.024 ms     9.5 useful TFLOPS   0.08x vs fa2-window
+  swfa           0.628 ms   106.2 useful TFLOPS   0.90x vs fa2-window
+
+N=16384
+  fa2-window     1.028 ms   131.7 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     10.232 ms    13.2 useful TFLOPS   0.10x vs fa2-window
+  flex           1.224 ms   110.7 useful TFLOPS   0.84x vs fa2-window
+  sdpa-mask     27.561 ms     4.9 useful TFLOPS   0.04x vs fa2-window
+  swfa           1.146 ms   118.2 useful TFLOPS   0.90x vs fa2-window
+
+N=32768
+  fa2-window     1.994 ms   136.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     40.889 ms     6.7 useful TFLOPS   0.05x vs fa2-window
+  flex           2.344 ms   116.5 useful TFLOPS   0.85x vs fa2-window
+  swfa           2.217 ms   123.1 useful TFLOPS   0.90x vs fa2-window
+
+wrote results_sym512_fwd.csv
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(512,512) fp16 fwd+bwd
+
+N=2048
+  fa2-window     1.030 ms    51.1 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.325 ms    39.7 useful TFLOPS   0.78x vs fa2-window
+  flex           1.708 ms    30.8 useful TFLOPS   0.60x vs fa2-window
+  sdpa-mask      2.371 ms    22.2 useful TFLOPS   0.43x vs fa2-window
+  swfa           1.375 ms    38.3 useful TFLOPS   0.75x vs fa2-window
+
+N=4096
+  fa2-window     1.447 ms    78.0 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      2.808 ms    40.2 useful TFLOPS   0.52x vs fa2-window
+  flex           3.837 ms    29.4 useful TFLOPS   0.38x vs fa2-window
+  sdpa-mask      7.964 ms    14.2 useful TFLOPS   0.18x vs fa2-window
+  swfa           1.642 ms    68.7 useful TFLOPS   0.88x vs fa2-window
+
+N=8192
+  fa2-window     2.118 ms   110.1 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     10.246 ms    22.8 useful TFLOPS   0.21x vs fa2-window
+  flex           7.347 ms    31.7 useful TFLOPS   0.29x vs fa2-window
+  sdpa-mask     30.948 ms     7.5 useful TFLOPS   0.07x vs fa2-window
+  swfa           3.077 ms    75.8 useful TFLOPS   0.69x vs fa2-window
+
+N=16384
+  fa2-window     4.050 ms   117.0 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     38.449 ms    12.3 useful TFLOPS   0.11x vs fa2-window
+  flex          14.586 ms    32.5 useful TFLOPS   0.28x vs fa2-window
+  sdpa-mask    119.290 ms     4.0 useful TFLOPS   0.03x vs fa2-window
+  swfa           5.738 ms    82.6 useful TFLOPS   0.71x vs fa2-window
+
+N=32768
+  fa2-window     7.884 ms   121.2 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense    153.162 ms     6.2 useful TFLOPS   0.05x vs fa2-window
+  flex          28.897 ms    33.1 useful TFLOPS   0.27x vs fa2-window
+  swfa          11.274 ms    84.7 useful TFLOPS   0.70x vs fa2-window
+
+wrote results_sym512_bwd.csv
+== causal256 ==
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(256,0) fp16 fwd
+
+N=4096
+  fa2-window     0.211 ms    39.6 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.653 ms    12.8 useful TFLOPS   0.32x vs fa2-window
+  flex           0.228 ms    36.6 useful TFLOPS   0.92x vs fa2-window
+  sdpa-mask      2.036 ms     4.1 useful TFLOPS   0.10x vs fa2-window
+  swfa           0.223 ms    37.4 useful TFLOPS   0.94x vs fa2-window
+
+N=8192
+  fa2-window     0.278 ms    61.2 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.571 ms    10.8 useful TFLOPS   0.18x vs fa2-window
+  flex           0.436 ms    38.9 useful TFLOPS   0.64x vs fa2-window
+  sdpa-mask      7.022 ms     2.4 useful TFLOPS   0.04x vs fa2-window
+  swfa           0.324 ms    52.5 useful TFLOPS   0.86x vs fa2-window
+
+N=16384
+  fa2-window     0.461 ms    74.3 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      5.643 ms     6.1 useful TFLOPS   0.08x vs fa2-window
+  flex           0.613 ms    55.8 useful TFLOPS   0.75x vs fa2-window
+  sdpa-mask     27.578 ms     1.2 useful TFLOPS   0.02x vs fa2-window
+  swfa           0.534 ms    64.2 useful TFLOPS   0.86x vs fa2-window
+
+N=32768
+  fa2-window     0.834 ms    82.4 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     21.702 ms     3.2 useful TFLOPS   0.04x vs fa2-window
+  flex           1.114 ms    61.7 useful TFLOPS   0.75x vs fa2-window
+  swfa           0.955 ms    71.9 useful TFLOPS   0.87x vs fa2-window
+
+wrote results_causal256_fwd.csv
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(256,0) fp16 fwd+bwd
+
+N=4096
+  fa2-window     0.819 ms    35.7 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.892 ms    15.5 useful TFLOPS   0.43x vs fa2-window
+  flex           1.468 ms    19.9 useful TFLOPS   0.56x vs fa2-window
+  sdpa-mask      7.979 ms     3.7 useful TFLOPS   0.10x vs fa2-window
+  swfa           1.016 ms    28.8 useful TFLOPS   0.81x vs fa2-window
+
+N=8192
+  fa2-window     1.191 ms    49.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      5.814 ms    10.2 useful TFLOPS   0.20x vs fa2-window
+  flex           4.981 ms    11.9 useful TFLOPS   0.24x vs fa2-window
+  sdpa-mask     31.115 ms     1.9 useful TFLOPS   0.04x vs fa2-window
+  swfa           1.629 ms    36.5 useful TFLOPS   0.73x vs fa2-window
+
+N=16384
+  fa2-window     2.181 ms    54.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     20.622 ms     5.8 useful TFLOPS   0.11x vs fa2-window
+  flex           9.925 ms    12.1 useful TFLOPS   0.22x vs fa2-window
+  sdpa-mask    119.900 ms     1.0 useful TFLOPS   0.02x vs fa2-window
+  swfa           3.058 ms    39.2 useful TFLOPS   0.71x vs fa2-window
+
+N=32768
+  fa2-window     4.196 ms    57.3 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     79.282 ms     3.0 useful TFLOPS   0.05x vs fa2-window
+  flex          20.452 ms    11.8 useful TFLOPS   0.21x vs fa2-window
+  swfa           5.853 ms    41.1 useful TFLOPS   0.72x vs fa2-window
+
+wrote results_causal256_bwd.csv
+== causal1024 ==
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(1024,0) fp16 fwd
+
+N=4096
+  fa2-window     0.404 ms    74.4 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.651 ms    46.2 useful TFLOPS   0.62x vs fa2-window
+  flex           0.412 ms    73.1 useful TFLOPS   0.98x vs fa2-window
+  sdpa-mask      1.850 ms    16.3 useful TFLOPS   0.22x vs fa2-window
+  swfa           0.354 ms    84.9 useful TFLOPS   1.14x vs fa2-window
+
+N=8192
+  fa2-window     0.555 ms   116.2 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.584 ms    40.7 useful TFLOPS   0.35x vs fa2-window
+  flex           0.809 ms    79.7 useful TFLOPS   0.69x vs fa2-window
+  sdpa-mask      7.018 ms     9.2 useful TFLOPS   0.08x vs fa2-window
+  swfa           0.616 ms   104.6 useful TFLOPS   0.90x vs fa2-window
+
+N=16384
+  fa2-window     1.022 ms   130.4 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      5.660 ms    23.5 useful TFLOPS   0.18x vs fa2-window
+  flex           1.215 ms   109.6 useful TFLOPS   0.84x vs fa2-window
+  sdpa-mask     27.592 ms     4.8 useful TFLOPS   0.04x vs fa2-window
+  swfa           1.142 ms   116.7 useful TFLOPS   0.90x vs fa2-window
+
+N=32768
+  fa2-window     1.985 ms   136.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     21.754 ms    12.5 useful TFLOPS   0.09x vs fa2-window
+  flex           2.328 ms   116.4 useful TFLOPS   0.85x vs fa2-window
+  swfa           2.208 ms   122.7 useful TFLOPS   0.90x vs fa2-window
+
+wrote results_causal1024_fwd.csv
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(1024,0) fp16 fwd+bwd
+
+N=4096
+  fa2-window     1.396 ms    75.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.951 ms    54.0 useful TFLOPS   0.72x vs fa2-window
+  flex           2.449 ms    43.0 useful TFLOPS   0.57x vs fa2-window
+  sdpa-mask      7.956 ms    13.2 useful TFLOPS   0.18x vs fa2-window
+  swfa           1.697 ms    62.1 useful TFLOPS   0.82x vs fa2-window
+
+N=8192
+  fa2-window     2.152 ms   104.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      5.833 ms    38.7 useful TFLOPS   0.37x vs fa2-window
+  flex           7.560 ms    29.9 useful TFLOPS   0.28x vs fa2-window
+  sdpa-mask     31.090 ms     7.3 useful TFLOPS   0.07x vs fa2-window
+  swfa           3.007 ms    75.0 useful TFLOPS   0.72x vs fa2-window
+
+N=16384
+  fa2-window     4.040 ms   115.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     20.590 ms    22.7 useful TFLOPS   0.20x vs fa2-window
+  flex          14.960 ms    31.2 useful TFLOPS   0.27x vs fa2-window
+  sdpa-mask    119.998 ms     3.9 useful TFLOPS   0.03x vs fa2-window
+  swfa           5.695 ms    81.9 useful TFLOPS   0.71x vs fa2-window
+
+N=32768
+  fa2-window     7.865 ms   120.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     79.500 ms    11.9 useful TFLOPS   0.10x vs fa2-window
+  flex          30.335 ms    31.2 useful TFLOPS   0.26x vs fa2-window
+  swfa          11.263 ms    84.2 useful TFLOPS   0.70x vs fa2-window
+
+wrote results_causal1024_bwd.csv
+== causal4096 ==
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(4096,0) fp16 fwd
+
+N=4096
+  fa2-window     0.649 ms   105.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.632 ms   108.8 useful TFLOPS   1.03x vs fa2-window
+  flex           0.803 ms    85.6 useful TFLOPS   0.81x vs fa2-window
+  sdpa-mask      1.850 ms    37.1 useful TFLOPS   0.35x vs fa2-window
+  swfa           0.624 ms   110.2 useful TFLOPS   1.04x vs fa2-window
+
+N=8192
+  fa2-window     1.424 ms   144.8 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.606 ms   128.4 useful TFLOPS   0.89x vs fa2-window
+  flex           1.951 ms   105.7 useful TFLOPS   0.73x vs fa2-window
+  sdpa-mask      7.036 ms    29.3 useful TFLOPS   0.20x vs fa2-window
+  swfa           1.440 ms   143.2 useful TFLOPS   0.99x vs fa2-window
+
+N=16384
+  fa2-window     3.026 ms   159.0 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      5.673 ms    84.8 useful TFLOPS   0.53x vs fa2-window
+  flex           3.331 ms   144.4 useful TFLOPS   0.91x vs fa2-window
+  sdpa-mask     27.621 ms    17.4 useful TFLOPS   0.11x vs fa2-window
+  swfa           3.149 ms   152.8 useful TFLOPS   0.96x vs fa2-window
+
+N=32768
+  fa2-window     6.276 ms   164.3 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     21.731 ms    47.4 useful TFLOPS   0.29x vs fa2-window
+  flex           6.995 ms   147.4 useful TFLOPS   0.90x vs fa2-window
+  swfa           6.567 ms   157.0 useful TFLOPS   0.96x vs fa2-window
+
+wrote results_causal4096_fwd.csv
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(4096,0) fp16 fwd+bwd
+
+N=4096
+  fa2-window     2.365 ms   101.7 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.930 ms   124.6 useful TFLOPS   1.23x vs fa2-window
+  flex           4.434 ms    54.3 useful TFLOPS   0.53x vs fa2-window
+  sdpa-mask      7.962 ms    30.2 useful TFLOPS   0.30x vs fa2-window
+  swfa           2.845 ms    84.6 useful TFLOPS   0.83x vs fa2-window
+
+N=8192
+  fa2-window     4.838 ms   149.2 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      5.840 ms   123.6 useful TFLOPS   0.83x vs fa2-window
+  flex          16.290 ms    44.3 useful TFLOPS   0.30x vs fa2-window
+  sdpa-mask     31.097 ms    23.2 useful TFLOPS   0.16x vs fa2-window
+  swfa           6.764 ms   106.7 useful TFLOPS   0.72x vs fa2-window
+
+N=16384
+  fa2-window    10.506 ms   160.3 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     20.723 ms    81.3 useful TFLOPS   0.51x vs fa2-window
+  flex          36.986 ms    45.5 useful TFLOPS   0.28x vs fa2-window
+  sdpa-mask    119.929 ms    14.0 useful TFLOPS   0.09x vs fa2-window
+  swfa          14.887 ms   113.1 useful TFLOPS   0.71x vs fa2-window
+
+N=32768
+  fa2-window    21.981 ms   164.2 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     79.359 ms    45.5 useful TFLOPS   0.28x vs fa2-window
+  flex          77.817 ms    46.4 useful TFLOPS   0.28x vs fa2-window
+  swfa          31.201 ms   115.7 useful TFLOPS   0.70x vs fa2-window
+
+wrote results_causal4096_bwd.csv
+== d64 ==
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=32 H_kv=32 D=64 window=(1024,0) fp16 fwd
+
+N=2048
+  fa2-window     0.270 ms    47.7 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.249 ms    51.8 useful TFLOPS   1.09x vs fa2-window
+  flex           0.229 ms    56.2 useful TFLOPS   1.18x vs fa2-window
+  sdpa-mask      0.902 ms    14.3 useful TFLOPS   0.30x vs fa2-window
+  swfa           0.207 ms    62.4 useful TFLOPS   1.31x vs fa2-window
+
+N=4096
+  fa2-window     0.391 ms    76.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.508 ms    59.3 useful TFLOPS   0.77x vs fa2-window
+  flex           0.452 ms    66.6 useful TFLOPS   0.87x vs fa2-window
+  sdpa-mask      2.469 ms    12.2 useful TFLOPS   0.16x vs fa2-window
+  swfa           0.337 ms    89.3 useful TFLOPS   1.16x vs fa2-window
+
+N=8192
+  fa2-window     0.710 ms    90.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.647 ms    39.2 useful TFLOPS   0.43x vs fa2-window
+  flex           0.649 ms    99.3 useful TFLOPS   1.09x vs fa2-window
+  sdpa-mask      9.774 ms     6.6 useful TFLOPS   0.07x vs fa2-window
+  swfa           0.577 ms   111.9 useful TFLOPS   1.23x vs fa2-window
+
+N=16384
+  fa2-window     1.353 ms    98.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      6.095 ms    21.9 useful TFLOPS   0.22x vs fa2-window
+  flex           1.200 ms   111.0 useful TFLOPS   1.13x vs fa2-window
+  sdpa-mask     38.718 ms     3.4 useful TFLOPS   0.03x vs fa2-window
+  swfa           1.082 ms   123.1 useful TFLOPS   1.25x vs fa2-window
+
+N=32768
+  fa2-window     2.665 ms   101.6 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     23.516 ms    11.5 useful TFLOPS   0.11x vs fa2-window
+  flex           2.333 ms   116.1 useful TFLOPS   1.14x vs fa2-window
+  swfa           2.094 ms   129.3 useful TFLOPS   1.27x vs fa2-window
+
+wrote results_d64_fwd.csv
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=32 H_kv=32 D=64 window=(1024,0) fp16 fwd+bwd
+
+N=2048
+  fa2-window     1.074 ms    42.0 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.996 ms    45.3 useful TFLOPS   1.08x vs fa2-window
+  flex           1.358 ms    33.2 useful TFLOPS   0.79x vs fa2-window
+  sdpa-mask      2.535 ms    17.8 useful TFLOPS   0.42x vs fa2-window
+  swfa           1.263 ms    35.8 useful TFLOPS   0.85x vs fa2-window
+
+N=4096
+  fa2-window     1.422 ms    74.1 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.985 ms    53.1 useful TFLOPS   0.72x vs fa2-window
+  flex           2.243 ms    47.0 useful TFLOPS   0.63x vs fa2-window
+  sdpa-mask      8.807 ms    12.0 useful TFLOPS   0.16x vs fa2-window
+  swfa           1.732 ms    60.8 useful TFLOPS   0.82x vs fa2-window
+
+N=8192
+  fa2-window     2.340 ms    96.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      6.075 ms    37.2 useful TFLOPS   0.39x vs fa2-window
+  flex           4.165 ms    54.2 useful TFLOPS   0.56x vs fa2-window
+  sdpa-mask     34.527 ms     6.5 useful TFLOPS   0.07x vs fa2-window
+  swfa           2.995 ms    75.4 useful TFLOPS   0.78x vs fa2-window
+
+N=16384
+  fa2-window     4.547 ms   102.6 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     22.312 ms    20.9 useful TFLOPS   0.20x vs fa2-window
+  flex           8.189 ms    57.0 useful TFLOPS   0.56x vs fa2-window
+  sdpa-mask    139.262 ms     3.3 useful TFLOPS   0.03x vs fa2-window
+  swfa           5.732 ms    81.4 useful TFLOPS   0.79x vs fa2-window
+
+N=32768
+  fa2-window     8.960 ms   105.8 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     86.104 ms    11.0 useful TFLOPS   0.10x vs fa2-window
+  flex          16.381 ms    57.9 useful TFLOPS   0.55x vs fa2-window
+  swfa          11.304 ms    83.9 useful TFLOPS   0.79x vs fa2-window
+
+wrote results_d64_bwd.csv
+== mistral ==
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=32 H_kv=8 D=128 window=(4096,0) bf16 fwd
+
+N=8192
+  fa2-window     2.598 ms   158.8 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      2.839 ms   145.3 useful TFLOPS   0.92x vs fa2-window
+  flex           2.817 ms   146.4 useful TFLOPS   0.92x vs fa2-window
+  sdpa-mask    127.389 ms     3.2 useful TFLOPS   0.02x vs fa2-window
+  swfa           2.644 ms   156.0 useful TFLOPS   0.98x vs fa2-window
+
+N=16384
+  fa2-window     5.747 ms   167.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     10.595 ms    90.8 useful TFLOPS   0.54x vs fa2-window
+  flex           6.393 ms   150.5 useful TFLOPS   0.90x vs fa2-window
+  swfa           5.935 ms   162.1 useful TFLOPS   0.97x vs fa2-window
+
+N=32768
+  fa2-window    12.175 ms   169.4 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     41.247 ms    50.0 useful TFLOPS   0.30x vs fa2-window
+  flex          13.762 ms   149.8 useful TFLOPS   0.88x vs fa2-window
+  swfa          12.683 ms   162.6 useful TFLOPS   0.96x vs fa2-window
+
+wrote results_mistral_fwd.csv
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=32 H_kv=8 D=128 window=(4096,0) bf16 fwd+bwd
+
+N=8192
+  fa2-window     9.082 ms   158.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     10.857 ms   132.9 useful TFLOPS   0.84x vs fa2-window
+  flex          23.591 ms    61.2 useful TFLOPS   0.38x vs fa2-window
+  sdpa-mask    282.693 ms     5.1 useful TFLOPS   0.03x vs fa2-window
+  swfa          13.300 ms   108.5 useful TFLOPS   0.68x vs fa2-window
+
+N=16384
+  fa2-window    20.260 ms   166.2 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     39.895 ms    84.4 useful TFLOPS   0.51x vs fa2-window
+  flex          67.149 ms    50.2 useful TFLOPS   0.30x vs fa2-window
+  swfa          28.931 ms   116.4 useful TFLOPS   0.70x vs fa2-window
+
+N=32768
+  fa2-window    42.672 ms   169.1 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense    155.338 ms    46.5 useful TFLOPS   0.27x vs fa2-window
+  flex         143.344 ms    50.3 useful TFLOPS   0.30x vs fa2-window
+  swfa          60.965 ms   118.4 useful TFLOPS   0.70x vs fa2-window
+
+wrote results_mistral_bwd.csv
+== bf16_sym512 ==
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(512,512) bf16 fwd
+
+N=2048
+  fa2-window     0.271 ms    55.4 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.337 ms    44.7 useful TFLOPS   0.81x vs fa2-window
+  flex           0.262 ms    57.4 useful TFLOPS   1.04x vs fa2-window
+  sdpa-mask      0.662 ms    22.7 useful TFLOPS   0.41x vs fa2-window
+  swfa           0.237 ms    63.6 useful TFLOPS   1.15x vs fa2-window
+
+N=4096
+  fa2-window     0.349 ms    92.3 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      0.725 ms    44.5 useful TFLOPS   0.48x vs fa2-window
+  flex           0.476 ms    67.7 useful TFLOPS   0.73x vs fa2-window
+  sdpa-mask      1.852 ms    17.4 useful TFLOPS   0.19x vs fa2-window
+  swfa           0.366 ms    88.2 useful TFLOPS   0.96x vs fa2-window
+
+N=8192
+  fa2-window     0.565 ms   117.9 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      2.679 ms    24.9 useful TFLOPS   0.21x vs fa2-window
+  flex           0.675 ms    98.7 useful TFLOPS   0.84x vs fa2-window
+  sdpa-mask      7.037 ms     9.5 useful TFLOPS   0.08x vs fa2-window
+  swfa           0.629 ms   106.0 useful TFLOPS   0.90x vs fa2-window
+
+N=16384
+  fa2-window     1.022 ms   132.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     10.095 ms    13.4 useful TFLOPS   0.10x vs fa2-window
+  flex           1.223 ms   110.8 useful TFLOPS   0.84x vs fa2-window
+  sdpa-mask     27.628 ms     4.9 useful TFLOPS   0.04x vs fa2-window
+  swfa           1.149 ms   117.9 useful TFLOPS   0.89x vs fa2-window
+
+N=32768
+  fa2-window     1.971 ms   138.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     40.366 ms     6.8 useful TFLOPS   0.05x vs fa2-window
+  flex           2.319 ms   117.7 useful TFLOPS   0.85x vs fa2-window
+  swfa           2.198 ms   124.2 useful TFLOPS   0.90x vs fa2-window
+
+wrote results_bf16_sym512_fwd.csv
+# NVIDIA A100-SXM4-40GB | torch 2.8.0+cu128 | B=1 H=16 H_kv=16 D=128 window=(512,512) bf16 fwd+bwd
+
+N=2048
+  fa2-window     0.974 ms    54.1 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      1.317 ms    40.0 useful TFLOPS   0.74x vs fa2-window
+  flex           1.699 ms    31.0 useful TFLOPS   0.57x vs fa2-window
+  sdpa-mask      2.334 ms    22.6 useful TFLOPS   0.42x vs fa2-window
+  swfa           1.334 ms    39.5 useful TFLOPS   0.73x vs fa2-window
+
+N=4096
+  fa2-window     1.440 ms    78.4 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense      2.808 ms    40.2 useful TFLOPS   0.51x vs fa2-window
+  flex           3.863 ms    29.2 useful TFLOPS   0.37x vs fa2-window
+  sdpa-mask      7.797 ms    14.5 useful TFLOPS   0.18x vs fa2-window
+  swfa           1.742 ms    64.8 useful TFLOPS   0.83x vs fa2-window
+
+N=8192
+  fa2-window     2.154 ms   108.2 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     10.188 ms    22.9 useful TFLOPS   0.21x vs fa2-window
+  flex           7.431 ms    31.4 useful TFLOPS   0.29x vs fa2-window
+  sdpa-mask     30.365 ms     7.7 useful TFLOPS   0.07x vs fa2-window
+  swfa           3.108 ms    75.0 useful TFLOPS   0.69x vs fa2-window
+
+N=16384
+  fa2-window     4.073 ms   116.4 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense     38.054 ms    12.5 useful TFLOPS   0.11x vs fa2-window
+  flex          14.811 ms    32.0 useful TFLOPS   0.28x vs fa2-window
+  sdpa-mask    116.083 ms     4.1 useful TFLOPS   0.04x vs fa2-window
+  swfa           5.787 ms    81.9 useful TFLOPS   0.70x vs fa2-window
+
+N=32768
+  fa2-window     7.929 ms   120.5 useful TFLOPS   1.00x vs fa2-window
+  fa2-dense    151.434 ms     6.3 useful TFLOPS   0.05x vs fa2-window
+  flex          29.325 ms    32.6 useful TFLOPS   0.27x vs fa2-window
+  swfa          11.329 ms    84.3 useful TFLOPS   0.70x vs fa2-window
+
+wrote results_bf16_sym512_bwd.csv
+== end-to-end GPT training, causal 512, fp16 ==
+# NVIDIA A100-SXM4-40GB | GPT 12L d1024 H8 D128 | causal window 512 | fp16 AMP
+
+N=4096
+  fa2-dense       66.99 ms/step     61142 tok/s  loss 0.0445  mem 6.34 GB
+  fa2-window      59.78 ms/step     68519 tok/s  loss 0.0405  mem 6.34 GB
+  swfa            62.40 ms/step     65646 tok/s  loss 0.0405  mem 6.44 GB
+
+N=8192
+  fa2-dense      122.96 ms/step     66625 tok/s  loss 0.2468  mem 9.23 GB
+  fa2-window      94.02 ms/step     87133 tok/s  loss 0.2266  mem 9.23 GB
+  swfa            99.17 ms/step     82604 tok/s  loss 0.2266  mem 9.42 GB
+
+N=16384
+  fa2-dense      277.84 ms/step     58970 tok/s  loss 1.2038  mem 15.69 GB
+  fa2-window     165.02 ms/step     99288 tok/s  loss 1.1572  mem 15.69 GB
+  swfa           174.69 ms/step     93790 tok/s  loss 1.1441  mem 16.06 GB
+
+wrote results_e2e_fp16.csv
+== end-to-end GPT training, causal 512, bf16 ==
+# NVIDIA A100-SXM4-40GB | GPT 12L d1024 H8 D128 | causal window 512 | bf16 AMP
+
+N=4096
+  fa2-dense       67.20 ms/step     60949 tok/s  loss 0.0445  mem 6.34 GB
+  fa2-window      59.72 ms/step     68591 tok/s  loss 0.0405  mem 6.34 GB
+  swfa            62.42 ms/step     65625 tok/s  loss 0.0405  mem 6.44 GB
+
+N=8192
+  fa2-dense      121.68 ms/step     67325 tok/s  loss 0.2468  mem 9.23 GB
+  fa2-window      93.16 ms/step     87935 tok/s  loss 0.2266  mem 9.23 GB
+  swfa            98.26 ms/step     83372 tok/s  loss 0.2266  mem 9.42 GB
+
+N=16384
+  fa2-dense      272.11 ms/step     60211 tok/s  loss 1.2040  mem 15.69 GB
+  fa2-window     161.33 ms/step    101558 tok/s  loss 1.1291  mem 15.69 GB
+  swfa           170.83 ms/step     95909 tok/s  loss 1.1640  mem 16.06 GB
+
+wrote results_e2e_bf16.csv
+DONE
